@@ -19,7 +19,7 @@ switches to sending online automatically, with no code changes.
 |---|---|
 | `dist/index.html` | Home page (all sections + enquiry form) |
 | `dist/privacy.html`, `dist/404.html` | Privacy notice (draft, owner to confirm) and not-found page |
-| `dist/styles.css`, `dist/script.js` | Styling and motion; menu, counters, reviews slider, form logic and WhatsApp/email fallback |
+| `dist/styles.css`, `dist/script.js` | Styling and motion; menu, counters, reviews slider, form logic and WhatsApp/email fallback; shared styles include the fixed contact rail |
 | `dist/assets/` | Hero image in WebP (800/1200/1774 px) + JPEG fallback |
 | `dist/assets/illustrations/` | 21 vector illustrations: six panel types, eight components, six workshop steps, technician at panel |
 | `dist/fonts/` | Self-hosted Manrope and DM Sans (SIL Open Font License) |
@@ -58,6 +58,10 @@ To use **real photos** instead, which is recommended once available, save a JPG 
 about 1200×800 px for each workshop step and point the matching `<img src>` in
 `dist/index.html` at it (keep the same `width`/`height` ratio of 3:2, or update the attributes).
 Product cards work best with a photo of the panel on a plain dark background, ratio 3:2.
+
+## Floating contact shortcuts
+
+The four buttons in the lower-right corner are present on every HTML page and stay fixed during scrolling. The chat bubble goes to the existing enquiry form (not a live-chat service), email opens the visitor’s mail app, WhatsApp opens a prefilled chat, and phone opens the dialler. Update the corresponding business contact links in all three HTML pages if those details change. The original mobile bottom bar has been replaced to avoid duplicate controls.
 
 ## Motion and owner-controlled sections
 
@@ -129,7 +133,7 @@ alternative is a paid Supabase plan, which is never paused and adds daily backup
 - [ ] `npm test` passes.
 - [ ] On the Vercel URL: send a clearly labelled test enquiry; find the row in Supabase; get the alert email.
 - [ ] Try invalid input (short message, bad phone, no consent): it is refused with a clear message.
-- [ ] Check phone and desktop: menu, product "Enquire" links, Call/WhatsApp bar, links in the contact block.
+- [ ] Check phone and desktop: menu, product "Enquire" links, four floating contact shortcuts (enquiry, email, WhatsApp, phone), links in the contact block.
 - [ ] Owner confirms the content items listed in `REVIEW.md` → *Needs the owner*.
 - [ ] Delete test rows from Supabase.
 

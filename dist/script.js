@@ -28,22 +28,6 @@
   const year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
 
-  /* ---------- Mobile quick-contact bar ----------
-     Shown once the visitor has scrolled past most of the hero (which has its own
-     call to action) and hidden again while the contact section is on screen. */
-  const quick = document.querySelector('[data-quick]');
-  const hero = document.querySelector('.hero');
-  const contact = document.querySelector('#contact');
-  if (quick && hero && contact) {
-    let contactVisible = false;
-    const updateQuick = () => quick.classList.toggle('is-hidden', contactVisible || window.scrollY < hero.offsetHeight * 0.6);
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(([entry]) => { contactVisible = entry.isIntersecting; updateQuick(); }, { threshold: 0.05 }).observe(contact);
-    }
-    window.addEventListener('scroll', updateQuick, { passive: true });
-    updateQuick();
-  }
-
   /* ---------- Motion ---------- */
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
