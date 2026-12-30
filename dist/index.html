@@ -51,7 +51,7 @@
   }
   </script>
 </head>
-<body>
+<body class="has-contact-rail">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
 
@@ -447,10 +447,20 @@
     </div>
   </footer>
 
-  <nav class="quick-contact is-hidden" aria-label="Quick contact" data-quick>
-    <a href="tel:+919825108477"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg> Call</a>
-    <a href="https://wa.me/919825108477?text=Hello%20SVI%2C%20I%20have%20a%20panel%20requirement." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8 8 0 1 1 12 20z"/></svg> WhatsApp</a>
-    <a href="#contact" class="qc-primary">Get a quote</a>
+  <!-- Persistent contact shortcuts: real links, no JavaScript required. -->
+  <nav class="contact-rail" aria-label="Contact SVI">
+    <a class="contact-rail-link contact-rail-chat" href="#contact" aria-label="Send an enquiry">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a9 9 0 0 1-9.5 9A9 9 0 0 1 7 19.4L3 21l1.6-4A9 9 0 1 1 21 11.5Z"/><circle cx="8" cy="11.5" r=".85" fill="currentColor" stroke="none"/><circle cx="12" cy="11.5" r=".85" fill="currentColor" stroke="none"/><circle cx="16" cy="11.5" r=".85" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a class="contact-rail-link contact-rail-email" href="mailto:ghanshyam_me2@yahoo.com?subject=Panel%20enquiry%20for%20SVI%20Control%20Panel" aria-label="Email SVI">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+    </a>
+    <a class="contact-rail-link contact-rail-whatsapp" href="https://wa.me/919825108477?text=Hello%20SVI%2C%20I%20have%20a%20panel%20requirement." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp SVI">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 1.8a10 10 0 0 0-8.7 14.9L2 22l5.4-1.4A10 10 0 1 0 12 1.8Z"/><path class="contact-rail-wa-handset" d="M8.4 6.6c-.4-.1-.8.1-1.1.4-.7.7-1 1.7-.7 2.7.8 2.8 3.6 5.7 6.4 6.8 1 .4 2.3.1 3.1-.6.4-.4.7-1 .7-1.5 0-.2-.1-.4-.4-.5l-2.3-1.1c-.3-.1-.6-.1-.8.2l-.8 1c-1.7-.7-2.9-1.9-3.6-3.4l.9-.9c.2-.2.3-.5.2-.8l-1-2.1c-.1-.2-.3-.3-.6-.2Z"/></svg>
+    </a>
+    <a class="contact-rail-link contact-rail-phone" href="tel:+919825108477" aria-label="Call SVI">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 18 18 0 0 1-7.85-2.79 17.7 17.7 0 0 1-5.46-5.46A18 18 0 0 1 3.72 5.78 2 2 0 0 1 5.71 3.6h3a2 2 0 0 1 1.98 1.72c.12.95.35 1.88.67 2.78a2 2 0 0 1-.45 2.11L9.64 11.48a14 14 0 0 0 5.46 5.46l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.83.55 2.78.67A2 2 0 0 1 22 16.92Z"/></svg>
+    </a>
   </nav>
 
   <script src="/script.js" defer></script>
